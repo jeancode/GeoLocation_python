@@ -1,0 +1,3 @@
+# GeoLocationIp - Dependencies
+# Python 3.7+ standard library only
+# No external dependencies required.
